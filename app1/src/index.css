@@ -1,0 +1,52 @@
+.navbar {
+    background-color: #2C3E50;
+}
+.navbar-brand{
+   background-color: #2C3E50; 
+}
+.navbar{
+    background-color: #2C3E50;
+}
+NavLink{
+    background-color: red;
+}
+.footer{
+    background-color: #2C3E50;
+}
+.underfooter{
+    background-color:#1A252F;
+}
+.icons .i{
+     width: 35px;
+  height: 35px;
+  border-radius: 50%;
+  border: 1px solid gray;
+     
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  
+
+
+}
+.start{
+    background-color: #1ABC9C;
+}
+.about{
+    background-color: #1ABC9C; 
+}
+
+
+/* .active-link:focus {
+  background-color: #1abc9c;
+  border-radius: 8px;
+  padding: 6px 14px;
+
+} */
+
+/* optional hover */
+/* .nav-link:hover {
+  color: #1abc9c !important;
+} */
+
+
